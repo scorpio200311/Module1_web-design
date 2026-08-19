@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Pane1-X</a>
+
+            <ul class="navbar">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="slider">
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img src="images/slider1.jpg" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="images/slider2.jpg" alt="">
+                    </div>
+                </div>
+
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+
+                <div class="swiper-scrollbar"></div>
+
+                <div class="swiper-pagination"></div>
+            </div>
+        </section>
+
+        <section id="about_us">
+            <div class="about_container">
+                <div class="left">
+                    <img src="images/about_us.jpg" alt="" data-aos="fade-up-right">
+                </div>
+
+                <div class="right">
+                    <small data-aos="fade-up-left" data-aos-delay="200">About_us</small>
+                    <h1 data-aos="fade-up" data-aos-delay="400">Lorem Ipsum</h1>
+                    <p data-aos="fade-up-left" data-aos-delay="600">Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis voluptate, perferendis fugit laudantium odio ea, dolores nesciunt dolorem quis non nobis commodi quam? Debitis dolorem repellat accusantium facilis architecto vero!</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="services"></section>
+    </main>
+
+    <footer></footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        var swiper = new Swiper('.mySwiper', {
+            loop: true,
+            autoplay: { delay: 3000, },
+            speed: 2000,
+            effect: 'coverflow',
+
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+
+            scrollbar: {
+                el: '.swiper-scrollbar',
+            },
+
+            pagination: {
+                el: '.swiper-pagination',
+                clickable: true,
+            },
+        });
+    </script>
+    <script>
+  AOS.init({
+    duration: 1000,
+    });
+</script>
+
+</body>
+
+</html>
